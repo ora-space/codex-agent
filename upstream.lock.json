@@ -1,16 +1,16 @@
 {
   "adapter": {
     "name": "@agentclientprotocol/codex-acp",
-    "version": "2.14.1",
-    "integrity": "sha512-EMERhUTjDFSj1w/yt5f/dp3uSri+cn0qmrPpGE0ez5dDjdmDUouqGYKDJBcWwAcD1NXJ0CG4wspCilLct+hxuw==",
-    "tarball": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.14.1.tgz"
+    "version": "2.15.0",
+    "integrity": "sha512-OVSf/4r1x0C9qPABdJTxmcMk18JlkabAAvYFGo5T9/zXqKEtcqwbwDc07XtUJVRstfj/+U8jHLmj4a1DlV3uIg==",
+    "tarball": "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.15.0.tgz"
   },
   "codex": {
     "name": "@openai/codex",
     "version": "0.177.4",
     "integrity": "sha512-lfogbYX9uDPAxBbIsVx1RbkYqwmi3Ir8EtY5O/yc3C2/lw0wFT91gNxh52Pv3jAymVjG67t5xByWEms3IX7rpw==",
     "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.4.tgz",
-    "requirement": "^0.177.3"
+    "requirement": "^0.177.4"
   },
   "platforms": {
     "win32-x64": {
